@@ -6,9 +6,9 @@ Why we need Cybersecurity more than ever.
 
 **Security Frameworks:**
 
-**Shared Responsibility Model: **Defines security responsibilities between cloud providers and customers.
+**Shared Responsibility Model:** Defines security responsibilities between cloud providers and customers.
 
-**Defense in Depth: **Uses multiple layers of security, incorporating tools like encryption and hashing.
+**Defense in Depth:** Uses multiple layers of security, incorporating tools like encryption and hashing.
 
 **Zero Trust Model:** Continuously verifies identities to prevent unauthorized access. Requires verification for all users and devices, regardless of location, to enhance security.
 
