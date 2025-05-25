@@ -17,3 +17,5 @@ Why we need Cybersecurity more than ever.
 **Encryption:** Transforms data into unreadable ciphertext, accessible only with the decryption key.
 
 **Hashing:** Ensures data integrity by generating a unique hash value, detecting any unauthorized changes.
+
+![NotebookLM Mind Map (2)](https://github.com/user-attachments/assets/275f2158-63e8-48c0-ab72-9de2a8bb40d6)
