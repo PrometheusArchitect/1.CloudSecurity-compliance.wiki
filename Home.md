@@ -4,15 +4,13 @@ Why we need Cybersecurity more than ever.
 
 **Modern Challenges:** With remote work and cloud services, data is accessed from various external locations, making security more complex.
 
-**Zero Trust Model:** Requires verification for all users and devices, regardless of location, to enhance security.
-
 **Security Frameworks:**
 
 **Shared Responsibility Model: **Defines security responsibilities between cloud providers and customers.
 
 **Defense in Depth: **Uses multiple layers of security, incorporating tools like encryption and hashing.
 
-**Zero Trust Model:** Continuously verifies identities to prevent unauthorized access.
+**Zero Trust Model:** Continuously verifies identities to prevent unauthorized access. Requires verification for all users and devices, regardless of location, to enhance security.
 
 **Encryption:** Transforms data into unreadable ciphertext, accessible only with the decryption key.
 
