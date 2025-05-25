@@ -6,7 +6,7 @@ Why we need Cybersecurity more than ever.
 
 **Zero Trust Model:** Requires verification for all users and devices, regardless of location, to enhance security.
 
-**# Security Frameworks:**
+**Security Frameworks:**
 
 **Shared Responsibility Model: **Defines security responsibilities between cloud providers and customers.
 
